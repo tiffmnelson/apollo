@@ -1,8 +1,7 @@
 ---
 title: Contributors
-toc: false
 ---
 
-This How-to Guide would not be possible without the following contributors.
+# Contributors
 
-{% include contributor-tiles-all.html %}
+Coming soon...
