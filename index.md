@@ -17,7 +17,7 @@ Apollo Portal is free to use for Australian-based research groups and research c
 ## Quick Start
 
 1. [Apply for an Apollo Instance](/apollo/pages/accessing-the-service)
-2. [Prepare your data files](/apollo/pages/loading-genomes)
+2. [Prepare your data files](/apollo/pages/preparing-data)
 3. [Upload genome assembly and annotations](/apollo/pages/loading-genomes)
 4. [Perform manual annotation](/apollo/pages/manual-annotation)
 5. [Visualise with JBrowse](/apollo/pages/jbrowse-visualisation)
