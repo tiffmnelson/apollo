@@ -1,6 +1,7 @@
 ---
 title: Australian Apollo Service
 description: Web-based genome curation and editing tools for Australian researchers
+layout: page
 ---
 
 ## Australian Apollo Service
