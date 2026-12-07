@@ -1,19 +1,33 @@
 ---
-title: How-to Guide landing page template
-type: template
-contributors: 
-description: Add a plain text description here.
-affiliations: 
-sidebar: false
+title: Australian Apollo Service
+description: Web-based genome curation and editing tools for Australian researchers
 ---
 
+## Australian Apollo Service
 
-**Replace the text below with your guide content!**
+The Australian Apollo Service provides web-based genome curation and editing tools for researchers. Apollo is a web-browser accessible system facilitating real-time collaborative curation and genome annotation editing.
 
-Example templates that you could use for different guides are available in this repository:
+We provide a hosted Apollo Portal where your genome assembly and supporting evidence files can be hosted, and all the system administration is taken care of, so you and your team can focus on the annotation curation itself.
 
-- [Standard page that can be used as a starting point for any type of guide.](example_page)
-- [Suggested structure for a guide describing how to use a bioinformatics workflow](example_bioinformatics_workflow_page)
-- [Suggested structure for documentation describing a workflow: based on Australian BioCommons documentation guidelines](example_workflow_documentation_page)
+Apollo Portal is free to use for Australian-based research groups and research consortia and is resourced to support genomes of any size.
 
-Use cases for different guides are described in the [How-to Guide for using this template](https://australianbiocommons.github.io/how-to-guide-template/how_to_guide_types).
+[Sign up for an account](https://apollo-portal.genome.edu.au/sign-up)
+
+## Quick Start
+
+1. [Apply for an Apollo Instance](/apollo/pages/accessing-the-service)
+2. [Prepare your data files](/apollo/pages/loading-genomes)
+3. [Upload genome assembly and annotations](/apollo/pages/loading-genomes)
+4. [Perform manual annotation](/apollo/pages/manual-annotation)
+5. [Visualise with JBrowse](/apollo/pages/jbrowse-visualisation)
+6. [Export and share annotations](/apollo/pages/exporting-sharing)
+
+## How to Cite
+
+> This work was supported by the Australian Apollo Service https://apollo-portal.genome.edu.au/ provided by Australian BioCommons and Operational Partners.
+
+## Acknowledgements
+
+The authors acknowledge the support of Australian BioCommons which is enabled by NCRIS via Bioplatforms Australia funding.
+
+The Australian Apollo Service is operated by QCIF and underpinned by computational resources provided by the Pawsey Supercomputing Research Centre and the ARDC Nectar Research Cloud hosted by AARNet.
