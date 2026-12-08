@@ -1,5 +1,8 @@
 source "https://rubygems.org"
 
-group :jekyll_plugins do
-    gem "github-pages"
-  end
+gem "jekyll", "~> 4.3.0"
+gem "jekyll-remote-theme"
+gem "jekyll-sitemap"
+gem "jekyll-github-metadata"
+gem "jemoji"
+gem "elixir-toolkit-theme-plugins"
